@@ -1,0 +1,18 @@
+{
+  "MitarbeiterDialog.tsx": {
+    "vorname": "z. B. Hans",
+    "nachname": "z. B. Müller",
+    "abteilung": "z. B. Elektro",
+    "telefon": "z. B. +49 123 456789",
+    "email": "z. B. hans.mueller@firma.de"
+  },
+  "AuftraegeDialog.tsx": {
+    "titel": "z. B. Installation Elektroanlage",
+    "beschreibung": "Leistungsumfang, Material, Besonderheiten...",
+    "prioritaet": "Wähle eine Priorität",
+    "status": "Wähle einen Status",
+    "faelligkeitsdatum": "Wann ist es fällig?",
+    "mitarbeiter": "Welcher Mitarbeiter?",
+    "notizen": "Spezielle Hinweise, Absprachen..."
+  }
+}

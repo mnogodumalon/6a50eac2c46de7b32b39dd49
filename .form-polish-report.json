@@ -1,0 +1,16 @@
+{
+  "entities": {
+    "Mitarbeiter": {
+      "placeholders_set": 5,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten (Kontakt/Personalinfo) — keine Numerik, keine Datumspfelder mit Differenzen, keine applookups mit numerischen Targets; nichts berechenbar"
+    },
+    "Aufträge": {
+      "placeholders_set": 7,
+      "defaults_keys": ["status", "prioritaet", "faelligkeitsdatum"],
+      "computed_keys": [],
+      "reason": "Auftragsmanagement ohne Numerik oder Kosten — Defaults setzen Status/Priorität und ein typisches Fälligkeitsdatum (heute+3 Tage); keine computed nötig"
+    }
+  }
+}

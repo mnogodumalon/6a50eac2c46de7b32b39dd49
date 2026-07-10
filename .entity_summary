@@ -1,0 +1,3 @@
+- Mitarbeiter (mitarbeiter): vorname[string/text], nachname[string/text], abteilung[string/text], telefon[string/tel], email[string/email]
+- Aufträge (auftraege): titel[string/text], beschreibung[string/textarea], prioritaet[lookup/select], status[lookup/select], faelligkeitsdatum[date/datetimeminute], standort[geo], mitarbeiter[applookup/select], notizen[string/textarea], dokumente[file]
+  → mitarbeiter links to app_id 6a50eaa3fc86886dd1105858

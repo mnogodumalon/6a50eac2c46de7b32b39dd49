@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "mitarbeiter",
+      "app_id": "6a50eaa3fc86886dd1105858",
+      "path": "/rest/apps/6a50eaa3fc86886dd1105858/records",
+      "allowed_fields": [
+        "vorname",
+        "nachname",
+        "abteilung",
+        "telefon",
+        "email"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Mitarbeiter — Formular"
+    },
+    {
+      "entity": "auftraege",
+      "app_id": "6a50eaa80f86deb47aa0b8fb",
+      "path": "/rest/apps/6a50eaa80f86deb47aa0b8fb/records",
+      "allowed_fields": [
+        "titel",
+        "beschreibung",
+        "prioritaet",
+        "status",
+        "faelligkeitsdatum",
+        "standort",
+        "notizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Aufträge — Formular"
+    }
+  ]
+}
